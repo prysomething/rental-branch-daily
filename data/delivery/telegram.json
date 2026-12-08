@@ -6,6 +6,12 @@
    "hash": "0bf8e396bb0741f8",
    "sent_at": "2026-12-08T17:43:37+09:00",
    "edited_at": null
+  },
+  "2026-12-09": {
+   "message_id": 3,
+   "hash": "34bc4c9445225120",
+   "sent_at": "2026-12-09T08:00:00+09:00",
+   "edited_at": null
   }
  },
  "check": {
@@ -13,12 +19,12 @@
   "bot": "@hc_rental_branch_daily_bot",
   "chat": "@hc_rental_branch_daily",
   "title": "카렌탈지점 Daily Newsletter",
-  "subscribers": 2,
+  "subscribers": 4,
   "error": null,
-  "at": "2026-12-08T17:43:36+09:00"
+  "at": "2026-12-09T07:18:15+09:00"
  },
  "last": {
-  "at": "2026-12-08T17:43:37+09:00",
-  "result": "2026-12-08 게시"
+  "at": "2026-12-09T08:00:00+09:00",
+  "result": "2026-12-09 게시"
  }
 }
