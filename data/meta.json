@@ -1,14 +1,14 @@
 {
- "id": "sample",
- "name": "팀 데일리",
- "cover_word": "TEAM",
- "description": "팀 맞춤 뉴스와 주요 지표를 평일 오전 8시에 정리합니다. (템플릿 샘플)",
+ "id": "rental-branch-daily",
+ "name": "카렌탈지점 Daily Newsletter",
+ "cover_word": "RENT",
+ "description": "장기렌터카·리스 시장, 차량 공급·잔존가치, 규제, 고객 동향과 주요 지표를 평일 오전 8시에 정리합니다.",
  "frequency_label": "평일 오전 8시",
- "team": "하나캐피탈",
- "news_title": "주요 동향",
+ "team": "하나캐피탈 카렌탈지점",
+ "news_title": "렌탈·리스 동향",
  "data_tab": false,
  "telegram": "",
  "send_at": "08:00",
- "web_url": "",
+ "web_url": "https://prysomething.github.io/rental-branch-daily",
  "hub_url": ""
 }
