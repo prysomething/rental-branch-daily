@@ -7,7 +7,7 @@
  "team": "하나캐피탈 카렌탈지점",
  "news_title": "렌탈·리스 동향",
  "data_tab": false,
- "telegram": "",
+ "telegram": "hc_rental_branch_daily",
  "send_at": "08:00",
  "web_url": "https://prysomething.github.io/rental-branch-daily",
  "hub_url": ""
